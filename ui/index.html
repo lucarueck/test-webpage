@@ -1,0 +1,51 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Will You Be My Valentine</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="sparkles"></div>
+    </div>
+
+    <div class="celebration" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <main class="card" aria-live="polite">
+      <div class="badge">Special Delivery</div>
+      <h1>Will you be my valentine?</h1>
+      <p class="sub">You can say no... if you can still reach the button.</p>
+
+      <div class="heart-row" aria-hidden="true">
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+      </div>
+
+      <div class="actions">
+        <button id="yesButton" class="btn yes">Yes, absolutely!</button>
+        <button id="noButton" class="btn no">No</button>
+      </div>
+
+      <section id="success" class="success" aria-live="polite">
+        <img src="success.jpg" alt="Celebration" />
+        <h2>Officially the cutest yes ever.</h2>
+        <p>Meet me for a sweet date and a million smiles.</p>
+      </section>
+
+      <div class="footer">
+        <span>Powered by glitter, good vibes, and brave hearts.</span>
+      </div>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
