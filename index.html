@@ -1,51 +1,62 @@
-﻿<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Will You Be My Valentine</title>
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <div class="bg">
-      <div class="orb orb-1"></div>
-      <div class="orb orb-2"></div>
-      <div class="orb orb-3"></div>
-      <div class="sparkles"></div>
-    </div>
+﻿<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oh, Baby – It's Race Time</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <main id="login-screen" class="container">
+        <section class="card login-card">
+            <h1>Joni, unlock your present!</h1>
 
-    <div class="celebration" aria-hidden="true">
-      <span></span><span></span><span></span><span></span><span></span><span></span>
-      <span></span><span></span><span></span><span></span><span></span><span></span>
-    </div>
+            <form id="unlock-form">
+                <label for="password-input" class="sr-only">Geburtsdatum</label>
+                <input type="text" id="password-input" placeholder="DD-MM-YYYY" autocomplete="off" required>
+                <button type="submit" id="unlock-btn"><span>UNLOCK</span></button>
+            </form>
 
-    <main class="card" aria-live="polite">
-      <div class="badge">Special Delivery</div>
-      <h1>Will you be my valentine?</h1>
-      <p class="sub">You can say no... if you can still reach the button.</p>
-
-      <div class="heart-row" aria-hidden="true">
-        <div class="heart"></div>
-        <div class="heart"></div>
-        <div class="heart"></div>
-      </div>
-
-      <div class="actions">
-        <button id="yesButton" class="btn yes">Yes, absolutely!</button>
-        <button id="noButton" class="btn no">No</button>
-      </div>
-
-      <section id="success" class="success" aria-live="polite">
-        <img src="success.jpg" alt="Celebration" />
-        <h2>Officially the cutest yes ever.</h2>
-        <p>Meet me for a sweet date and a million smiles.</p>
-      </section>
-
-      <div class="footer">
-        <span>Powered by glitter, good vibes, and brave hearts.</span>
-      </div>
+            <p id="error-msg" class="error" style="display: none;">Falscher Code – versuch es noch einmal.</p>
+            <p class="hint">Hinweis: Dein Geburtsdatum im Format DD-MM-YYYY</p>
+        </section>
     </main>
 
-    <script src="app.js"></script>
-  </body>
+    <main id="gift-screen" class="container gift-container" style="display: none;">
+        <section class="gift-card">
+            <div class="checkered-strip" aria-hidden="true"></div>
+
+            <header class="gift-header">
+                <h1>OH, BABY IT'S RACE TIME</h1>
+            </header>
+
+            <figure class="hero-photo">
+                <img src="./images.jpg" alt="Kartfahrengutschein">
+            </figure>
+
+            <div class="race-track" aria-hidden="true">
+                <div class="track-line"></div>
+                <div class="kart">🏎️</div>
+                <div class="finish-line">🏁</div>
+            </div>
+
+            <div class="voucher-box">
+                <p class="voucher-kicker">OFFIZIELLER GUTSCHEIN</p>
+                <h2>1× GEMEINSAMES<br>KARTFAHREN</h2>
+                <p class="gift-desc">Auf meinen Nacken!</p>
+                <div class="date-badge"><span>TERMIN</span> NOCH OFFEN</div>
+            </div>
+
+            <audio id="triple-audio" preload="auto">
+                <source src="./oh-baby-a-triple.mp3" type="audio/mpeg">
+            </audio>
+            <audio id="race-audio" loop preload="auto">
+                <source src="./tu-tu-tu-du-max-verstappen.mp3" type="audio/mpeg">
+            </audio>
+        </section>
+    </main>
+
+    <script src="./app.js"></script>
+</body>
 </html>
